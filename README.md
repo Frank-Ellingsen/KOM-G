@@ -1,4 +1,6 @@
 # KOM-G: KomKostra – Økonomistyring og KOSTRA Rapporteringsplattform 2024
+
+> **Independent portfolio build.** Not commissioned by, affiliated with or endorsed by Kristiansand kommune. Figures are for demonstration only. Part of the [data_frank portfolio](https://frank-ellingsen.github.io/datafrank.github.io/).
 **Kristiansand Kommune – Finansiell Virksomhetsstyring, Månedsrapport per August (Måned 08)**
 
 ---
